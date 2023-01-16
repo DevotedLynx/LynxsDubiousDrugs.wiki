@@ -7,14 +7,14 @@ will most likely contain a link to a word doc at some point
 ## What do the drugs do?
 
 ### Adrenalin*
-_who really knows what it could be_
-increases your run speed and stamina for 180s
-will OD on the 3rd time
-possible to OD on the 2nd time if you have blood loss
-
+_who really knows what it could be_ <br>
+increases your run speed and stamina for 180s <br>
+will OD on the 3rd time <br>
+possible to OD on the 2nd time if you have blood loss <br>
+<br>
 ### M.U.L.E
-_not really an acronym!_
-decreases the effects of carrying equipment by 20%!
-also stacks!
+_not really an acronym!_ <br>
+decreases the effects of carrying equipment by 20%! <br>
+also stacks! <br>
 OD on 3 
 wont make you look like a crack head
