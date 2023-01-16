@@ -11,10 +11,11 @@ _who really knows what it could be_ <br>
 increases your run speed and stamina for 180s <br>
 will OD on the 3rd time <br>
 possible to OD on the 2nd time if you have blood loss <br>
+makes you look like a crack head! <br>
 <br>
 ### M.U.L.E
 _not really an acronym!_ <br>
 decreases the effects of carrying equipment by 20%! <br>
 also stacks! <br>
-OD on 3 
+OD on 3 <br>
 wont make you look like a crack head
