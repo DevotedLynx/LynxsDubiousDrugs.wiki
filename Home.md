@@ -16,5 +16,12 @@ makes you look like a crack head! <br>
 _not really an acronym!_ <br>
 decreases the effects of carrying equipment by 20%! <br>
 also stacks! <br>
+Lasts 180s <br>
 OD on 3 <br>
-wont make you look like a crack head
+wont make you look like a crack head <br>
+
+### soon maybe, Staminaid
+_may contain human bits_ <br>
+adds 20 points of stamina back to you! <br>
+max you can take is 3 (od on 4) <br>
+stays in your system for 30m (so no more than 3 per 30mins)
