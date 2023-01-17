@@ -22,6 +22,7 @@ wont make you look like a crack head <br>
 
 ### soon maybe, Staminaid
 _may contain human bits_ <br>
-adds 20 points of stamina back to you! <br>
+adds 40% of stamina back to you! <br>
 max you can take is 3 (od on 4) <br>
+has a mild calming and pain reduction effect <br>
 stays in your system for 30m (so no more than 3 per 30mins)
