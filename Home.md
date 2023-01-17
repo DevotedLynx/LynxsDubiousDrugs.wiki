@@ -20,7 +20,7 @@ Lasts 180s <br>
 OD on 3 <br>
 wont make you look like a crack head <br>
 
-### soon maybe, Staminaid
+### Staminaid
 _may contain human bits_ <br>
 adds 40% of stamina back to you! <br>
 max you can take is 3 (od on 4) <br>
