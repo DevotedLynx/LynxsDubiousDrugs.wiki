@@ -6,7 +6,7 @@ will most likely contain a link to a word doc at some point
 
 ## What do the drugs do?
 
-### Adrenalin*
+### Adrenalyn
 _who really knows what it could be_ <br>
 increases your run speed and stamina for 180s <br>
 will OD on the 3rd time <br>
