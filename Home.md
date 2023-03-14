@@ -26,3 +26,9 @@ adds 40% of stamina back to you! <br>
 max you can take is 3 (od on 4) <br>
 has a mild calming and pain reduction effect <br>
 stays in your system for 30m (so no more than 3 per 30mins)
+
+### Amanita Muscaria
+_do you want to live for 5 more minutes?_ <br>
+makes you "invincible" to most forms of damage except for unknown,burn/fire,drowning,collision,shell(like tank shell) and explosive for 5 mins <br>
+can only take one every 20mins <br>
+might not actually prevent any damage <br>
