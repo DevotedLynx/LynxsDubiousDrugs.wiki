@@ -9,6 +9,7 @@ will most likely contain a link to a word doc at some point
 ### Adrenalyn
 _who really knows what it could be_ <br>
 increases your run speed and stamina for 180s <br>
+will suffer a penalty to stamina regen after it wears off for 6mins <br>
 will OD on the 3rd time <br>
 possible to OD on the 2nd time if you have blood loss <br>
 makes you look like a crack head! <br>
