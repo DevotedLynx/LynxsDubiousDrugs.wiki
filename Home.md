@@ -33,3 +33,10 @@ _do you want to live for 5 more minutes?_ <br>
 makes you "invincible" to most forms of damage except for unknown,burn/fire,drowning,collision,shell(like tank shell) and explosive for 5 mins <br>
 can only take one every 20mins <br>
 might not actually prevent any damage <br>
+
+### HemoDynamic Stim
+_oh god it burns_ <br>
+kicks your system into overdrive and repurposes some other cells into blood for you! <br>
+great low space option for topping up everyone with 1ltr of blood for FREE _terms and conditions apply_ <br>
+Time in system: 1800s
+max of 3 per 1800s
